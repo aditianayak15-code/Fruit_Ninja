@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruit Slash</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="game">
+
+    <div id="topBar">
+        <div class="stat">🍎 Score: <span id="score">0</span></div>
+        <div class="stat">⏱️ <span id="timer">60</span></div>
+        <div class="stat">❤️ <span id="lives">3</span></div>
+    </div>
+
+    <div id="combo">
+        🔥 COMBO x<span id="comboNumber">2</span>
+    </div>
+
+    <canvas id="slashCanvas"></canvas>
+
+    <div id="startScreen">
+        <h1>🍉 FRUIT SLASH</h1>
+        <p>Slice the fruits. Avoid the bombs! 💣</p>
+
+        <button id="startButton">START GAME</button>
+
+        <div id="highScore">
+            High Score: 0
+        </div>
+    </div>
+
+    <div id="gameOverScreen">
+        <h2>💥 GAME OVER</h2>
+
+        <div id="finalScore">
+            Your Score: 0
+        </div>
+
+        <button id="restartButton">
+            PLAY AGAIN
+        </button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
